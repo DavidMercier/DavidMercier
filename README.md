@@ -5,12 +5,13 @@ I'm a materials scientist with a PhD, based in Lyon, France. I use data, modelin
 ## Selected projects
 
 - [indy](https://github.com/DavidMercier/indy) - A Python library and workbench for indentation and microstructure analysis, bringing together workflows inspired by NIMS, PopIn, STABiX, and TriDiMap. It is an evolving project, not a complete port of those toolboxes.
+- [STABiX](https://github.com/stabix/stabix) - A toolbox for studying slip transmission across grain boundaries and crystal plasticity.
 - [NIMS](https://github.com/DavidMercier/NIMS) - Tools for analyzing nanoindentation data, including material properties in bulk, thin-film, and multilayer systems.
 - [PopIn](https://github.com/DavidMercier/PopIn) - Tools for analyzing pop-in events in indentation curves and exploring their statistical behavior.
 - [TriDiMap](https://github.com/DavidMercier/TriDiMap) - Tools for plotting and analyzing mechanical-property maps from indentation data.
-- [Hough Transformation for SEM images](https://github.com/DavidMercier/HoughTransformation) - MATLAB and Python workflows for highlighting candidate slip lines in scanning electron microscope images.
 - [Indentation workshop materials](https://github.com/DavidMercier/Indentation2025_AnsysWorkshop) - Workshop examples for machine-learning clustering, crystal-plasticity modeling, and nanoindentation analysis.
 - [ScratchPlot](https://github.com/DavidMercier/ScratchPlot) - Tools for plotting and analyzing scratch-test results.
+- [Hough Transformation for SEM images](https://github.com/DavidMercier/HoughTransformation) - MATLAB and Python workflows for highlighting candidate slip lines in scanning electron microscope images.
 
 ## What I'm looking for
 
