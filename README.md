@@ -1,19 +1,6 @@
 # Hi, I'm David
 
-I'm a Senior R&D Engineer with a PhD in materials science, based in Lyon, France. I work at the intersection of materials science, Integrated Computational Materials Engineering (ICME), material design, material informatics, and scientific software.
-
-My work connects research and industrial engineering: understanding how materials behave, analyzing experimental data, and turning methods into practical tools.
-
-## What I enjoy
-
-- Exploring materials behavior through experiments, data, and computational models
-- Building useful tools for indentation analysis, mechanical-property mapping, and microstructure analysis
-- Making scientific workflows easier to reproduce, understand, and share
-- Learning from researchers, engineers, and open-source contributors
-
-## What I'm working toward
-
-I aim to help bridge materials research and practical engineering software. I'm particularly interested in reusable, well-documented tools that make materials analysis more accessible and support reproducible research.
+I'm a materials scientist with a PhD, based in Lyon, France. I use data, modeling, and software to understand materials and build practical, reproducible tools. My work connects research and industrial engineering: understanding how materials behave, analyzing experimental data, and turning methods into practical tools. I aim to help bridge materials research and practical engineering software. I'm particularly interested in reusable, well-documented tools that make materials analysis more accessible and support reproducible research.
 
 ## Selected projects
 
@@ -44,8 +31,3 @@ Data is most useful when it can be shared with permission and includes relevant 
 - [LinkedIn](https://www.linkedin.com/in/david-mercier-02803824/)
 - [Google Scholar](https://scholar.google.com/citations?user=qy1b928AAAAJ&hl=en)
 - [ResearchGate](https://www.researchgate.net/profile/David-Mercier)
-- [GitHub](https://github.com/DavidMercier)
-
-## About this repository
-
-This repository contains the source for my personal biography website. Open `index.html` in a browser to view it, or use a local static-file server such as VS Code Live Server.
