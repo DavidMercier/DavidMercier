@@ -1,6 +1,6 @@
 # Hi, I'm David
 
-I'm a materials scientist with a PhD, based in Lyon, France. I use data, modeling, and software to understand materials and build practical, reproducible tools. My work connects research and industrial engineering: understanding how materials behave, analyzing experimental data, and turning methods into practical tools. I aim to help bridge materials research and practical engineering software. I'm particularly interested in reusable, well-documented tools that make materials analysis more accessible and support reproducible research.
+I'm a materials scientist, based in Lyon, France. I use data, modeling, and software to understand materials and build practical, reproducible tools. My work connects research and industrial engineering: understanding how materials behave, analyzing experimental data, and turning methods into practical tools. I aim to help bridge materials research and practical engineering software. I'm particularly interested in reusable, well-documented tools that make materials analysis more accessible and support reproducible research.
 
 ## Selected projects
 
