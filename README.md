@@ -12,6 +12,8 @@ I'm a materials scientist, based in Lyon, France. I use data, modeling, and soft
 - [Indentation workshop materials](https://github.com/DavidMercier/Indentation2025_AnsysWorkshop) - Workshop examples for machine-learning clustering, crystal-plasticity modeling, and nanoindentation analysis.
 - [ScratchPlot](https://github.com/DavidMercier/ScratchPlot) - Tools for plotting and analyzing scratch-test results.
 - [Hough Transformation for SEM images](https://github.com/DavidMercier/HoughTransformation) - MATLAB and Python workflows for highlighting candidate slip lines in scanning electron microscope images.
+- [Engineering Materials Science Functions] (https://github.com/DavidMercier/Engineering-Materials-Science-Functions) - A collection of engineering and materials-science functions and utilities.
+
 
 ## What I'm looking for
 
